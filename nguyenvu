@@ -1,12 +1,12 @@
 local Rayfield = loadstring(game:HttpGet("https://sirius.menu/rayfield"))()
 
 local Window = Rayfield:CreateWindow({
-    Name = "Luno Hub",
-    LoadingTitle = "LunoScript Loading...",
-    LoadingSubtitle = "by Lunodz28",
+    Name = "Hdat Hub",
+    LoadingTitle = "Khngscript Loading...",
+    LoadingSubtitle = "by Khangdz28",
     ConfigurationSaving = {
         Enabled = true,
-        FolderName = "LunoHub",
+        FolderName = "HdatHub",
         FileName = "Config"
     },
     KeySystem = false,
